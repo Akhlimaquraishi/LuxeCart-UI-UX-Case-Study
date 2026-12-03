@@ -1,0 +1,6 @@
+{
+  "name": "LuxeCart Design System & Brand Platform",
+  "description": "An interactive design system, branding guide, UX research case study, and high-fidelity prototype playground for LuxeCart, a premium fashion e-commerce experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
