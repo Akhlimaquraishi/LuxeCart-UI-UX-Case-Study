@@ -1,6 +1,5 @@
 # ✨ LuxeCart – Premium E-Commerce UI/UX Case Study
 
-![License](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Status](https://img.shields.io/badge/Status-Portfolio-success)
 ![Responsive](https://img.shields.io/badge/Responsive-Yes-brightgreen)
 ![Accessibility](https://img.shields.io/badge/WCAG-AA-orange)
@@ -299,6 +298,19 @@ npm run preview
 **Jiten Moni Das**
 
 Portfolio project created to demonstrate modern UI/UX design, responsive web design, and design system development for professional web design opportunities.
+
+---
+
+## Original Project & Attribution
+
+This repository is based on the LuxeCart UI/UX case study originally published by [Jiten Moni Das](https://github.com/jiten54/luxecart-ui-ux-case-study).
+
+- Original repository: https://github.com/jiten54/luxecart-ui-ux-case-study
+- Original creator: Jiten Moni Das
+
+This upload is a reference/learning copy, not an independently created project. The original design, documentation, and project materials belong to their respective creator.
+
+**License note:** No LICENSE file was found in the original repository when this README was reviewed. Attribution does not itself grant permission to redistribute copyrighted material. Please obtain the creator's permission or keep this copy private until reuse rights are clear.
 
 ---
 
