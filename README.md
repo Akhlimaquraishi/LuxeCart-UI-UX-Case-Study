@@ -303,14 +303,14 @@ Portfolio project created to demonstrate modern UI/UX design, responsive web des
 
 ## Original Project & Attribution
 
-This repository is based on the LuxeCart UI/UX case study originally published by [Jiten Moni Das](https://github.com/jiten54/luxecart-ui-ux-case-study).
+This repository credits **Jiten Moni Das**, who is named as the author in the source README included with this project.
 
-- Original repository: https://github.com/jiten54/luxecart-ui-ux-case-study
-- Original creator: Jiten Moni Das
+- Original creator named in the source README: Jiten Moni Das
+- Original source repository URL: not independently verified
 
 This upload is a reference/learning copy, not an independently created project. The original design, documentation, and project materials belong to their respective creator.
 
-**License note:** No LICENSE file was found in the original repository when this README was reviewed. Attribution does not itself grant permission to redistribute copyrighted material. Please obtain the creator's permission or keep this copy private until reuse rights are clear.
+**License note:** No LICENSE file is present in this uploaded repository. Attribution alone does not grant permission to redistribute copyrighted material. Verify the original source license or obtain the creator's permission before making this copy public.
 
 ---
 
