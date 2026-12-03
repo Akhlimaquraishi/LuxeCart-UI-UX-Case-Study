@@ -293,27 +293,14 @@ npm run preview
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Project Information
 
-**Jiten Moni Das**
-
-Portfolio project created to demonstrate modern UI/UX design, responsive web design, and design system development for professional web design opportunities.
-
----
-
-## Original Project & Attribution
-
-This repository credits **Jiten Moni Das**, who is named as the author in the source README included with this project.
-
-- Original creator named in the source README: Jiten Moni Das
-- Original source repository URL: not independently verified
-
-This upload is a reference/learning copy, not an independently created project. The original design, documentation, and project materials belong to their respective creator.
-
-**License note:** No LICENSE file is present in this uploaded repository. Attribution alone does not grant permission to redistribute copyrighted material. Verify the original source license or obtain the creator's permission before making this copy public.
-
----
+**Project:** LuxeCart – Premium E-Commerce UI/UX Case Study  
+**Category:** UI/UX Design & E-Commerce  
+**Purpose:** Learning and design exploration
 
 ## ⭐ Support
+
+If you find this project useful, consider giving the repository a ⭐ Star. Thank you for visiting!
 
 If you enjoyed this project, consider giving the repository a **⭐ Star** to support future improvements.
